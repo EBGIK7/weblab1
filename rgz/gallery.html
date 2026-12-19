@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="Галерея — учебный магазин компьютерной техники «Контур».">
+  <title>Галерея | Контур</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <!-- Внутренние стили относятся только к оформлению галереи. --><style>.gallery-figure img { object-position: center 47%; }</style>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>Контур</a>
+      <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О магазине</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="gallery.html" aria-current="page">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="theme-button" type="button" id="theme" aria-pressed="false">Тёмная тема</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro">
+      <p class="eyebrow">Галерея</p>
+      <h1>Рабочие места и техника</h1>
+      <p>Посмотрите разные варианты оснащения и послушайте короткую памятку о подборе компьютера.</p>
+    </section>
+    <section class="panel gallery-panel" aria-labelledby="slider-title">
+      <h2 id="slider-title">Примеры оснащения</h2>
+      <figure class="gallery-figure">
+        <img id="slide-image" src="images/desk.jpg" alt="Игровой стол с фиолетовой подсветкой">
+        <figcaption id="slide-caption">Игровое рабочее место</figcaption>
+      </figure>
+      <div class="slider-controls">
+        <button type="button" class="theme-button" id="previous">← Назад</button>
+        <output id="slide-number" aria-live="polite">1 / 3</output>
+        <button type="button" class="theme-button" id="next">Далее →</button>
+      </div>
+    </section>
+    <section class="panel section-block audio-panel">
+      <h2>Аудиопамятка по выбору</h2>
+      <audio controls preload="metadata" src="media/guide.mp3">Ваш браузер не поддерживает аудио.</audio>
+      <details><summary>Читать текст памятки</summary><p>При выборе компьютера начните с задач. Для учёбы и офиса часто хватает встроенной графики. Для игр проверьте требования конкретной игры к видеокарте. Перед сборкой сверьте совместимость процессора, платы и памяти.</p></details>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Контур</strong> · Учебный проект, 2026</p>
+      <div><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a></div>
+    </div>
+  </footer>
+</body>
+</html>

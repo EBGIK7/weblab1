@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="Каталог техники — учебный магазин компьютерной техники «Контур».">
+  <title>Каталог техники | Контур</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>Контур</a>
+      <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О магазине</a>
+      <a href="catalog.html" aria-current="page">Каталог</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="theme-button" type="button" id="theme" aria-pressed="false">Тёмная тема</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro">
+      <p class="eyebrow">Каталог</p>
+      <h1>Подберите технику</h1>
+      <p>Ищите по названию и характеристикам или выберите категорию.</p>
+    </section>
+    <section aria-labelledby="items-heading">
+      <h2 id="items-heading" class="sr-only">Товары</h2>
+      <div class="filters panel">
+        <label>Поиск<input type="text" id="product-search" placeholder="Например, Ryzen или SSD"></label>
+        <label>Категория<select id="category"><option value="">Все категории</option><option value="laptops">Ноутбуки</option><option value="parts">Комплектующие</option><option value="accessories">Периферия</option></select></label>
+      </div>
+      <p id="catalog-status" role="status">Загружаем каталог…</p>
+      <div class="product-grid" id="product-grid"></div>
+      <noscript><p>Для загрузки каталога и расчёта включите JavaScript.</p></noscript>
+    </section>
+    <dialog id="product-dialog" aria-labelledby="product-title">
+      <form method="dialog" class="dialog-actions"><button type="submit" class="theme-button">Закрыть</button></form>
+      <img id="product-image" alt="">
+      <h2 id="product-title"></h2>
+      <p id="product-info"></p>
+      <p id="product-price" class="price"></p>
+    </dialog>
+    <section class="section-block" id="build">
+      <div class="panel build-panel">
+        <h2>Калькулятор сборки ПК</h2>
+        <p>Базовый комплект включает плату AM4, SSD 1 ТБ, блок питания и корпус. Процессоры в списке имеют встроенную графику.</p>
+        <form id="calculator">
+          <div class="form-grid">
+            <label>Процессор<select name="cpu"><option value="11000">Ryzen 5 5600G · 11 000 ₽</option><option value="16500">Ryzen 7 5700G · 16 500 ₽</option></select></label>
+            <label>Видеокарта<select name="gpu"><option value="0">Встроенная · 0 ₽</option><option value="26500">GeForce RTX 4060 · 26 500 ₽</option></select></label>
+            <label>Оперативная память DDR4, <output id="memory-value" for="memory">16 ГБ</output><input id="memory" name="memory" type="range" min="16" max="64" step="16" value="16"></label>
+            <label>Цвет корпуса для предпросмотра<input name="caseColor" type="color" value="#173d37"></label>
+          </div>
+          <div class="build-total"><span id="case-preview" aria-hidden="true"></span><p>Ориентировочная стоимость <output id="total" aria-live="polite">—</output></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Контур</strong> · Учебный проект, 2026</p>
+      <div><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a></div>
+    </div>
+  </footer>
+</body>
+</html>

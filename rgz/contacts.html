@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="Контакты и консультация — учебный магазин компьютерной техники «Контур».">
+  <title>Контакты и консультация | Контур</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>Контур</a>
+      <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="about.html">О магазине</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html" aria-current="page">Контакты</a>
+      </nav>
+      <button class="theme-button" type="button" id="theme" aria-pressed="false">Тёмная тема</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro">
+      <p class="eyebrow">Контакты</p>
+      <h1>Обсудите подбор техники</h1>
+      <p>Форма проверяет данные и показывает итог прямо на странице. Учебные телефон и email приведены для демонстрации ссылок.</p>
+    </section>
+    <div class="split">
+      <section class="panel form-panel">
+        <h2>Форма обратной связи</h2>
+        <form id="feedback" novalidate>
+          <fieldset>
+            <legend>Контактные данные</legend>
+            <div class="form-grid">
+              <label>Имя<input name="name" type="text" required maxlength="70" autocomplete="name" placeholder="Например, Ярослав"><span class="error" id="name-error"></span></label>
+              <label>Email<input name="email" type="email" required autocomplete="email" placeholder="name@example.com"><span class="error" id="email-error"></span></label>
+              <label>Телефон<input name="phone" type="tel" required autocomplete="tel" pattern="[+0-9 \(\)\-]{10,22}" placeholder="+7 (900) 123-45-67"><span class="error" id="phone-error"></span></label>
+              <label>Удобная дата<input name="date" type="date" required><span class="error" id="date-error"></span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Детали обращения</legend>
+            <label>Тема обращения<select name="topic" required><option value="">Выберите тему</option><option>Подбор компьютера</option><option>Совместимость деталей</option><option>Доставка и получение</option></select><span class="error" id="topic-error"></span></label>
+            <label>Сообщение<textarea name="message" required minlength="10" maxlength="1500" rows="4" placeholder="Опишите задачи и примерный бюджет"></textarea><span class="error" id="message-error"></span></label>
+            <label>Приложение, до 5 МБ<input name="attachment" type="file" accept=".pdf,.jpg,.jpeg,.png,.txt"><span class="error" id="attachment-error"></span></label>
+          </fieldset>
+          <fieldset>
+            <legend>Предпочитаемый способ связи</legend>
+            <div class="choice-row"><label><input name="channel" type="radio" value="email" required> Email</label><label><input name="channel" type="radio" value="телефон" required> Телефон</label></div>
+            <span class="error" id="channel-error"></span>
+          </fieldset>
+          <label class="check"><input name="consent" type="checkbox" required> Согласен на локальную проверку данных</label>
+          <span class="error" id="consent-error"></span>
+          <button class="button" type="submit">Проверить обращение</button>
+          <p id="form-status" role="status" tabindex="-1"></p>
+        </form>
+      </section>
+      <aside class="panel contact-panel">
+        <h2>Контакты</h2>
+        <address><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a><span>Санкт-Петербург</span></address>
+        <!-- Встроенный стиль показывает отдельный интервал в блоке контактов. -->
+        <p style="margin-top: 1.5rem">Пн–Пт, 10:00–19:00</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Контур</strong> · Учебный проект, 2026</p>
+      <div><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a></div>
+    </div>
+  </footer>
+</body>
+</html>

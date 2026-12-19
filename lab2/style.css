@@ -1,0 +1,24 @@
+body { font: 16px/1.45 Arial, Helvetica, sans-serif; color: #090b0c; }
+.hero {
+  min-height: clamp(490px, 49vw, 760px);
+  padding: clamp(24px, 4.3vw, 80px);
+  background: linear-gradient(90deg, #96d3e6 0%, #acdfea 48%, transparent 57%),
+    url("images/hero.jpg") right center / auto 100% no-repeat, #a9deea;
+}
+h1 { font-size: clamp(2.35rem, 4.35vw, 4.7rem); line-height: 1.02; letter-spacing: -.045em; max-width: 11.1em; }
+.hero-copy { max-width: 27em; margin-top: 32px; }
+.button {
+  display: inline-block; padding: .55em 1.35em; border: 1px solid currentColor;
+  border-radius: 2em; background: white; color: #090b0c; text-decoration: none;
+  font-size: .9rem; cursor: pointer; transition: background .2s, color .2s, transform .2s;
+}
+.hero-copy .button { margin-top: 24px; }
+.button:hover { background: #122f3e; color: white; }
+a:focus, button:focus, summary:focus { outline: 3px solid #397cff; outline-offset: 4px; }
+.button:active { transform: translateY(2px); background: #0a4a67; color: white; }
+@media (max-width: 680px) {
+  .hero {
+    background: linear-gradient(90deg, #bce5ef 4%, #bce5efd9 40%, #bce5ef50),
+      url("images/hero.jpg") 70% center / auto 100% no-repeat, #bce5ef;
+  }
+}

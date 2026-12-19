@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Веб-разработка — Блызень Ярослав Романович</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #192d2a;
+      background: #f0f3ee;
+      line-height: 1.55;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header {
+      background: #193931;
+      color: #fff;
+      border-bottom: .35rem solid #c6dd8d;
+    }
+    .wrap { width: min(70rem, calc(100% - 2.5rem)); margin-inline: auto; }
+    header .wrap { padding-block: clamp(2.6rem, 7vw, 5rem); }
+    h1 { margin: 0 0 .6rem; font-size: clamp(2rem, 6vw, 4.2rem); line-height: 1.1; }
+    header p { margin: 0; color: #dce9df; font-size: clamp(1rem, 2vw, 1.2rem); }
+    main { padding-block: 2rem 3.5rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+      gap: 1rem;
+    }
+    article {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 1.35rem;
+      border-radius: .8rem;
+      border: 1px solid #d5dfd2;
+      background: #fff;
+    }
+    article:last-child { background: #e8f0d8; border-color: #cddab8; }
+    .kind { margin: 0; color: #3b594c; font-size: .9rem; font-weight: 650; }
+    h2 { margin: .45rem 0 .35rem; line-height: 1.2; font-size: 1.45rem; }
+    .summary { margin: 0 0 1.25rem; }
+    a {
+      margin-top: auto;
+      padding: .55rem .85rem;
+      border-radius: .4rem;
+      background: #254b3f;
+      color: #fff;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    a:hover { background: #17362d; text-decoration: underline; }
+    a:focus-visible { outline: 3px solid #254b3f; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Веб-разработка</h1>
+      <p>Блызень Ярослав Романович · группа ИП-31</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="cards">
+      <article>
+        <p class="kind">Лабораторная работа №1</p>
+        <h2>Пешком по городу</h2>
+        <p class="summary">Три страницы о прогулках по Санкт-Петербургу, Москве и Праге.</p>
+        <a href="./lab1/" aria-label="Открыть работу «Пешком по городу»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="kind">Лабораторная работа №2</p>
+        <h2>Первый экран Ostro</h2>
+        <p class="summary">Фоновое изображение, типографика и оформление ссылки.</p>
+        <a href="./lab2/" aria-label="Открыть работу «Первый экран Ostro»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="kind">Лабораторная работа №3</p>
+        <h2>Вёрстка Ostro</h2>
+        <p class="summary">Секции и карточки с позиционированием, Flexbox и CSS Grid.</p>
+        <a href="./lab3/" aria-label="Открыть работу «Вёрстка Ostro»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="kind">Лабораторная работа №4</p>
+        <h2>Лендинг Ostro</h2>
+        <p class="summary">Адаптивная страница с фиксированным меню и якорной навигацией.</p>
+        <a href="./lab4/" aria-label="Открыть работу «Лендинг Ostro»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="kind">Лабораторная работа №5</p>
+        <h2>Практика JavaScript</h2>
+        <p class="summary">Счётчик, фильтр, карточки товаров и список задач.</p>
+        <a href="./lab5/" aria-label="Открыть работу «Практика JavaScript»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+      <article>
+        <p class="kind">Расчётно-графическое задание</p>
+        <h2>Контур</h2>
+        <p class="summary">Учебный магазин компьютерной техники с каталогом, галереей и формой.</p>
+        <a href="./rgz/" aria-label="Открыть работу «Контур»">Открыть работу <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef3fc; color: #162746; font: 1rem/1.55 system-ui, sans-serif; }
+header { padding: 32px 16px; background: #162746; color: white; }
+header div, main, footer { width: min(100% - 32px, 1040px); margin-inline: auto; }
+h1, h2, h3, p { margin: 0 0 .65em; }
+main { padding-block: 26px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+section { padding: 22px; background: white; border-radius: 14px; box-shadow: 0 3px 12px #1b366314; }
+.wide { grid-column: 1 / -1; }
+#products { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 12px; }
+.product-card { border: 1px solid #d0daec; border-radius: 10px; padding: 12px; }
+img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; }
+input, button { font: inherit; border-radius: 7px; padding: .5em .75em; }
+input { display: block; width: 100%; border: 1px solid #7889a9; }
+button { border: 0; color: white; background: #254bbb; cursor: pointer; }
+button:hover { background: #183488; }
+:focus-visible { outline: 3px solid #9d4af0; outline-offset: 3px; }
+.row, #todo-list li { display: flex; align-items: center; gap: 10px; }
+#todo-list { list-style: none; padding: 0; }
+#todo-list li { justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #d0daec; overflow-wrap: anywhere; }
+footer { padding-bottom: 20px; }
+@media (max-width: 670px) { main { grid-template-columns: 1fr; } }

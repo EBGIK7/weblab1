@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="Практика JavaScript">
+  <title>Практика JavaScript</title>
+  <link rel="icon" href="data:,">
+  
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header><div><p>Веб-разработка · Лабораторная работа 5</p><h1>Практика JavaScript</h1></div></header>
+<main>
+  <section>
+    <h2>1. Счётчик кликов</h2>
+    <p>Нажатий: <output id="count" aria-live="polite">0</output></p>
+    <button id="increment" type="button">Увеличить счётчик</button>
+  </section>
+  <section>
+    <h2>2. Фильтрация списка</h2>
+    <label for="filter">Поиск по фруктам</label>
+    <input id="filter" type="text" placeholder="Например, груша">
+    <ul id="fruit-list"><li>яблоко</li><li>банан</li><li>апельсин</li><li>груша</li></ul>
+    <p id="fruit-empty" role="status" hidden>Совпадений нет.</p>
+  </section>
+  <section class="wide">
+    <h2>3. Динамические карточки товаров</h2>
+    <div id="products"></div>
+    <p id="purchase" role="status"></p>
+  </section>
+  <section class="wide">
+    <h2>4. Список задач</h2>
+    <form id="todo-form">
+      <label for="task-input">Новая задача</label>
+      <div class="row"><input id="task-input" required maxlength="120" placeholder="Подготовить проект"><button>Добавить</button></div>
+    </form>
+    <ul id="todo-list"></ul>
+  </section>
+</main>
+<footer>Блызень Я. Р. · ИП-31</footer>
+</body>
+</html>

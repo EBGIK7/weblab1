@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="О магазине — учебный магазин компьютерной техники «Контур».">
+  <title>О магазине | Контур</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>Контур</a>
+      <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="about.html" aria-current="page">О магазине</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="theme-button" type="button" id="theme" aria-pressed="false">Тёмная тема</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="page-intro">
+      <p class="eyebrow">О магазине</p>
+      <h1>Как мы подбираем технику</h1>
+      <p>«Контур» показывает, как сравнить изделия и составить бюджет сборки. Каталог и контакты используются в учебном проекте.</p>
+    </section>
+    <div class="split">
+      <section>
+        <h2>Подбор компьютера</h2>
+        <ol>
+          <li>Определите программы, игры и рабочие задачи.</li>
+          <li>Выберите подходящую производительность и предел расходов.</li>
+          <li>Сравните варианты в каталоге и посчитайте комплект в калькуляторе.</li>
+        </ol>
+        <section class="section-block">
+          <h3>Из чего складывается конфигурация</h3>
+          <dl><dt>Процессор</dt><dd>Выполняет инструкции программ.</dd><dt>Оперативная память</dt><dd>Хранит данные открытых программ на время работы.</dd><dt>SSD</dt><dd>Хранит систему, программы и файлы.</dd></dl>
+          <section>
+            <h4>Накопитель</h4>
+            <p>Разъём и протокол SSD должны поддерживаться материнской платой.</p>
+            <section>
+              <h5>Формат M.2</h5>
+              <p>M.2 обозначает формат платы; протокол проверяют отдельно.</p>
+              <section>
+                <h6>Перед покупкой</h6>
+                <p>Сверьте длину накопителя и поддержку NVMe в инструкции к плате.</p>
+              </section>
+            </section>
+          </section>
+        </section>
+      </section>
+      <aside class="panel">
+        <h2>Что подготовить</h2>
+        <ul><li>Список программ и игр</li><li>Разрешение монитора</li><li>Бюджет с учётом периферии</li></ul>
+        <a class="button" href="contacts.html">К форме консультации</a>
+      </aside>
+    </div>
+    <section class="section-block">
+      <h2>Варианты получения</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Пример условий для разных способов получения</caption>
+          <thead><tr><th rowspan="2" scope="col">Способ</th>
+            <th colspan="2" scope="colgroup">Условия</th></tr>
+            <tr><th scope="col">Срок</th><th scope="col">Стоимость</th></tr></thead>
+          <tbody><tr><th scope="row">Самовывоз</th><td>В день готовности</td><td>0 ₽</td></tr><tr><th scope="row">Курьер</th><td>1–2 рабочих дня</td><td>От 450 ₽</td></tr><tr><th scope="row">Пункт выдачи</th><td>2–4 рабочих дня</td><td>От 300 ₽</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Контур</strong> · Учебный проект, 2026</p>
+      <div><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a></div>
+    </div>
+  </footer>
+</body>
+</html>

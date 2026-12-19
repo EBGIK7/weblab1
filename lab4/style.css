@@ -1,0 +1,79 @@
+body { font: 16px/1.45 Arial, Helvetica, sans-serif; color: #090b0c; }
+.hero {
+  min-height: clamp(490px, 49vw, 760px);
+  padding: clamp(24px, 4.3vw, 80px);
+  background: linear-gradient(90deg, #96d3e6 0%, #acdfea 48%, transparent 57%),
+    url("images/hero.jpg") right center / auto 100% no-repeat, #a9deea;
+}
+h1 { font-size: clamp(2.35rem, 4.35vw, 4.7rem); line-height: 1.02; letter-spacing: -.045em; max-width: 11.1em; }
+.hero-copy { max-width: 27em; margin-top: 32px; }
+.button {
+  display: inline-block; padding: .55em 1.35em; border: 1px solid currentColor;
+  border-radius: 2em; background: white; color: #090b0c; text-decoration: none;
+  font-size: .9rem; cursor: pointer; transition: background .2s, color .2s, transform .2s;
+}
+.hero-copy .button { margin-top: 24px; }
+.button:hover { background: #122f3e; color: white; }
+a:focus, button:focus, summary:focus { outline: 3px solid #397cff; outline-offset: 4px; }
+.button:active { transform: translateY(2px); background: #0a4a67; color: white; }
+@media (max-width: 680px) {
+  .hero {
+    background: linear-gradient(90deg, #bce5ef 4%, #bce5efd9 40%, #bce5ef50),
+      url("images/hero.jpg") 70% center / auto 100% no-repeat, #bce5ef;
+  }
+}
+
+/* Нижний блок позиционируется относительно первого экрана. */
+.hero { position: relative; min-height: clamp(540px, 49vw, 760px); }
+.hero-copy { position: absolute; left: clamp(24px, 4.3vw, 80px); bottom: clamp(28px, 4vw, 72px); max-width: min(27em, 75%); margin: 0; }
+.wrap { width: min(100% - 2 * clamp(24px, 4.3vw, 80px), 1300px); margin-inline: auto; }
+.section { padding-block: clamp(42px, 6vw, 98px); }
+.section h2 { font-size: clamp(2.2rem, 5vw, 4.4rem); line-height: 1.04; margin-bottom: .6em; letter-spacing: -.04em; }
+.about { background: #f0f0f4; }
+.about h2 { font-weight: 400; font-size: clamp(2rem, 3.7vw, 3.6rem); }
+.about-content { display: flex; align-items: center; gap: clamp(24px, 5vw, 64px); }
+.about-content > * { flex: 1; min-width: 0; }
+.about-content p { font-size: clamp(1.12rem, 2vw, 1.8rem); font-weight: 600; line-height: 1.25; }
+.about-content p + p { margin-top: 1em; }
+.about-content img { width: 100%; border-radius: 14px; }
+.products { background: #080808; color: white; }
+.tailor { max-width: 38rem; margin-bottom: 3rem; }
+.products h3 { font-size: clamp(1.4rem, 2.5vw, 2rem); }
+.product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 42px 28px; }
+.product { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.product img { width: 100%; aspect-ratio: 5 / 3; object-fit: cover; border-radius: 12px; margin-bottom: 14px; }
+.product p, .tailor p { font-size: clamp(1rem, 1.6vw, 1.3rem); }
+.product p { flex: 1; }
+.products .button { background: transparent; color: white; list-style: none; }
+.products .button::-webkit-details-marker { display: none; }
+.products .button:hover, .products .button:active { background: white; color: #090b0c; }
+.products details { margin-top: 12px; }
+.products details p { margin-top: 12px; }
+@media (max-width: 680px) {
+  .about-content { flex-direction: column; align-items: stretch; }
+  .product-grid { grid-template-columns: 1fr; }
+}
+
+/* Высота фиксированной шапки также задаёт отступ якорной прокрутки. */
+:root { --header-height: 64px; }
+html { scroll-behavior: smooth; scroll-padding-top: var(--header-height); }
+body { padding-top: var(--header-height); }
+.top { position: fixed; z-index: 2; inset: 0 0 auto; height: var(--header-height); background: white; box-shadow: 0 1px 12px #0002; }
+.top .wrap { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.brand { background: #111; color: white; border-radius: 24px; padding: .3em .75em; font-weight: bold; letter-spacing: .25em; text-decoration: none; }
+.top nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px clamp(8px, 3vw, 36px); }
+.top nav a { font-size: clamp(.69rem, 1.5vw, .95rem); text-decoration: none; }
+.top nav a:hover { text-decoration: underline; }
+.top nav a:active, .contact a:active { color: #215fc0; }
+.team { text-align: center; }
+.team .intro { max-width: 34em; margin: auto auto 2.3em; font-size: clamp(1.15rem, 2.6vw, 2.1rem); font-weight: 600; line-height: 1.25; }
+.team h3 { margin-bottom: 22px; }
+.team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.team-grid img { width: 100%; border-radius: 14px; }
+.contact { background: #f0f0f4; }
+.contact address { font-style: normal; display: grid; gap: 12px; justify-items: start; font-size: clamp(1.3rem, 4vw, 2.6rem); }
+.contact h2::before { content: "☎"; display: inline-block; margin-right: .3em; }
+footer { padding-block: 38px; background: #080808; color: white; }
+footer .wrap { display: flex; justify-content: space-between; gap: 18px; align-items: center; flex-wrap: wrap; }
+@media (max-width: 680px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

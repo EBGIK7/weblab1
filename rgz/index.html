@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Блызень Ярослав Романович">
+  <meta name="description" content="Компьютерная техника для ваших задач — учебный магазин компьютерной техники «Контур».">
+  <title>Компьютерная техника для ваших задач | Контур</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true"></span>Контур</a>
+      <nav aria-label="Основная навигация">
+      <a href="index.html" aria-current="page">Главная</a>
+      <a href="about.html">О магазине</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="contacts.html">Контакты</a>
+      </nav>
+      <button class="theme-button" type="button" id="theme" aria-pressed="false">Тёмная тема</button>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="home-hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Магазин компьютерной техники</p>
+        <h1>Техника для ваших задач</h1>
+        <p>Подберите ноутбук, комплектующие или периферию для работы, учёбы и игр. Стоимость ПК можно рассчитать прямо на сайте.</p>
+        <div class="actions"><a class="button" href="catalog.html">Открыть каталог <span aria-hidden="true">↗</span></a><a class="text-link" href="catalog.html#build">Рассчитать сборку</a></div>
+      </div>
+      <figure class="hero-photo"><img src="images/desk.jpg" alt="Игровое рабочее место с монитором и фиолетовой подсветкой"><figcaption>Игровое рабочее место</figcaption></figure>
+    </section>
+    <section class="section-block" aria-labelledby="departments">
+      <h2 id="departments">Что есть в каталоге</h2>
+      <div class="category-grid">
+        <article class="category"><img src="images/laptop.jpg" alt="Ноутбук на деревянном столе"><div><h3>Ноутбуки</h3><a href="catalog.html?category=laptops">Смотреть ноутбуки →</a></div></article>
+        <article class="category"><img src="images/cpu.jpg" alt="Процессор на материнской плате"><div><h3>Комплектующие</h3><a href="catalog.html?category=parts">Смотреть комплектующие →</a></div></article>
+        <article class="category"><img src="images/keyboard.jpg" alt="Компактная клавиатура"><div><h3>Периферия</h3><a href="catalog.html?category=accessories">Смотреть периферию →</a></div></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p><strong>Контур</strong> · Учебный проект, 2026</p>
+      <div><a href="tel:+78120000000">+7 (812) 000-00-00</a><a href="mailto:hello@kontur.example">hello@kontur.example</a></div>
+    </div>
+  </footer>
+</body>
+</html>

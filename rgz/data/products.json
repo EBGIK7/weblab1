@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Air 14",
+    "category": "laptops",
+    "price": 59990,
+    "image": "laptop",
+    "description": "Тонкий ноутбук с экраном 14″, 16 ГБ оперативной памяти и SSD 512 ГБ. Для учёбы, видео и работы с документами."
+  },
+  {
+    "name": "Ryzen 5 5600G",
+    "category": "parts",
+    "price": 11000,
+    "image": "cpu",
+    "description": "Шестиядерный процессор со встроенной графикой. Подходит для плат AM4 с поддерживаемой версией BIOS."
+  },
+  {
+    "name": "Плата Circuit B550",
+    "category": "parts",
+    "price": 8990,
+    "image": "board",
+    "description": "Материнская плата для AM4 с памятью DDR4 и разъёмом M.2 для совместимого SSD."
+  },
+  {
+    "name": "Клавиатура Compact",
+    "category": "accessories",
+    "price": 3290,
+    "image": "keyboard",
+    "description": "Компактная клавиатура для рабочего стола. Мультимедийные клавиши помогают управлять звуком."
+  },
+  {
+    "name": "Наушники Studio",
+    "category": "accessories",
+    "price": 4590,
+    "image": "headphones",
+    "description": "Полноразмерные закрытые наушники с мягкими амбушюрами. Для музыки и видеозвонков."
+  },
+  {
+    "name": "Мышь Glide",
+    "category": "accessories",
+    "price": 2490,
+    "image": "mouse",
+    "description": "Беспроводная мышь с регулируемой чувствительностью. Удобна для офисных задач и работы в дороге."
+  }
+]
